@@ -1,0 +1,8 @@
+{
+  "name": "Star Destroyer",
+  "description": "An addictive cosmic arcade game where you tap to destroy stars and protect the galaxy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
